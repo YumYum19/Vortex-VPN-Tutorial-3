@@ -1,0 +1,2 @@
+Place your tutorial images (step1.jpg, step2.jpg, step3.jpg, step4.jpg, step5.jpg) in this directory.
+When placed here, they will automatically display in the step-by-step guides!

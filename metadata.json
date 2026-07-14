@@ -1,0 +1,6 @@
+{
+  "name": "Vortex VPN Tutorial",
+  "description": "Premium VPN Step-by-Step Connection Guide by Vortex Digital Myanmar",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
